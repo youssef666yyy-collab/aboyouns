@@ -1,0 +1,831 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>أبو يونس للإنقاذ | ونش إنقاذ سيارات ونقل كرفانات 24 ساعة</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #070B14;
+            --bg-card: #0D1526;
+            --bg-card-hover: #131E36;
+            --gold: #F5B82E;
+            --gold-dark: #D99B16;
+            --text-main: #F8FAFC;
+            --text-muted: #94A3B8;
+            --border: rgba(245, 184, 46, 0.22);
+            --green: #16A34A;
+            --green-hover: #15803D;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Cairo', sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            width: 92%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(7, 11, 20, 0.92);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .nav-wrapper {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 14px 0;
+            gap: 15px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .brand-icon {
+            width: 42px;
+            height: 42px;
+            border-radius: 10px;
+            background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+            color: #070B14;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 900;
+            font-size: 1.2rem;
+        }
+
+        .brand-text h1 {
+            font-size: 1.15rem;
+            font-weight: 800;
+            color: var(--gold);
+            line-height: 1.2;
+        }
+
+        .brand-text span {
+            font-size: 0.72rem;
+            color: var(--text-muted);
+            display: block;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            align-items: center;
+            gap: 22px;
+        }
+
+            nav ul a {
+                font-size: 0.95rem;
+                font-weight: 600;
+                color: #E2E8F0;
+                transition: 0.2s;
+            }
+
+                nav ul a:hover {
+                    color: var(--gold);
+                }
+
+        .header-call {
+            background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+            color: #070B14;
+            padding: 9px 18px;
+            border-radius: 10px;
+            font-weight: 800;
+            font-size: 0.92rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: 0.2s;
+            white-space: nowrap;
+        }
+
+            .header-call:hover {
+                transform: translateY(-2px);
+                box-shadow: 0 6px 20px rgba(245, 184, 46, 0.35);
+            }
+
+        /* Hero Section */
+        .hero {
+            padding: 55px 0 45px;
+            background: radial-gradient(circle at top right, rgba(245, 184, 46, 0.12), transparent 45%), radial-gradient(circle at bottom left, rgba(29, 78, 216, 0.12), transparent 45%);
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.15fr 0.85fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(245, 184, 46, 0.12);
+            border: 1px solid var(--border);
+            color: var(--gold);
+            padding: 6px 16px;
+            border-radius: 999px;
+            font-size: 0.88rem;
+            font-weight: 700;
+            margin-bottom: 18px;
+        }
+
+        .hero h2 {
+            font-size: 2.6rem;
+            font-weight: 900;
+            line-height: 1.25;
+            margin-bottom: 14px;
+        }
+
+            .hero h2 span {
+                color: var(--gold);
+            }
+
+        .hero p {
+            color: var(--text-muted);
+            font-size: 1.08rem;
+            margin-bottom: 26px;
+            max-width: 560px;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-bottom: 30px;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+            color: #070B14;
+            padding: 13px 28px;
+            border-radius: 12px;
+            font-weight: 800;
+            font-size: 1rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: 0.25s;
+            border: none;
+            cursor: pointer;
+        }
+
+            .btn-primary:hover {
+                transform: translateY(-2px);
+                box-shadow: 0 8px 25px rgba(245, 184, 46, 0.35);
+            }
+
+        .btn-whatsapp {
+            background: var(--green);
+            color: #fff;
+            padding: 13px 28px;
+            border-radius: 12px;
+            font-weight: 800;
+            font-size: 1rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: 0.25s;
+        }
+
+            .btn-whatsapp:hover {
+                background: var(--green-hover);
+                transform: translateY(-2px);
+            }
+
+        .hero-stats {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 12px;
+        }
+
+        .stat-box {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 12px;
+            text-align: center;
+        }
+
+            .stat-box strong {
+                display: block;
+                color: var(--gold);
+                font-size: 1.05rem;
+                font-weight: 800;
+            }
+
+            .stat-box span {
+                font-size: 0.78rem;
+                color: var(--text-muted);
+            }
+
+        .hero-banner-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+        }
+
+            .hero-banner-card img {
+                width: 100%;
+                height: auto;
+                display: block;
+                object-fit: cover;
+            }
+
+        /* Section Headings */
+        .section {
+            padding: 70px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 42px;
+        }
+
+            .section-title h3 {
+                font-size: 2rem;
+                font-weight: 800;
+                color: #fff;
+                margin-bottom: 8px;
+            }
+
+                .section-title h3 span {
+                    color: var(--gold);
+                }
+
+            .section-title p {
+                color: var(--text-muted);
+                font-size: 1rem;
+            }
+
+        /* Services */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .service-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 26px 22px;
+            transition: 0.25s;
+        }
+
+            .service-card:hover {
+                background: var(--bg-card-hover);
+                transform: translateY(-4px);
+                border-color: var(--gold);
+            }
+
+            .service-card h4 {
+                color: var(--gold);
+                font-size: 1.2rem;
+                margin-bottom: 10px;
+            }
+
+            .service-card p {
+                color: var(--text-muted);
+                font-size: 0.94rem;
+            }
+
+        /* Portfolio */
+        .filter-tabs {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+
+        .filter-btn {
+            background: var(--bg-card);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 8px 20px;
+            border-radius: 999px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+            .filter-btn.active,
+            .filter-btn:hover {
+                background: var(--gold);
+                color: #070B14;
+                border-color: var(--gold);
+            }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+            gap: 22px;
+        }
+
+        .work-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            overflow: hidden;
+            transition: 0.25s;
+            cursor: pointer;
+        }
+
+            .work-card:hover {
+                transform: translateY(-4px);
+                border-color: var(--gold);
+            }
+
+            .work-card img {
+                width: 100%;
+                height: 230px;
+                object-fit: cover;
+                display: block;
+                background: #0B1220;
+            }
+
+        .work-info {
+            padding: 15px 18px;
+        }
+
+        .work-tag {
+            display: inline-block;
+            font-size: 0.75rem;
+            font-weight: 700;
+            color: var(--gold);
+            background: rgba(245, 184, 46, 0.12);
+            padding: 3px 10px;
+            border-radius: 6px;
+            margin-bottom: 6px;
+        }
+
+        .work-info h4 {
+            font-size: 1rem;
+            font-weight: 700;
+            color: #fff;
+        }
+
+        /* Order Form */
+        .order-section {
+            background: linear-gradient(180deg, rgba(13, 21, 38, 0.55), var(--bg-dark));
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .order-box {
+            max-width: 720px;
+            margin: 0 auto;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 32px;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+            .form-group.full {
+                grid-column: 1 / -1;
+            }
+
+            .form-group label {
+                font-size: 0.9rem;
+                font-weight: 700;
+                color: #E2E8F0;
+            }
+
+            .form-group input,
+            .form-group select,
+            .form-group textarea {
+                background: #070B14;
+                border: 1px solid rgba(148, 163, 184, 0.3);
+                color: #fff;
+                padding: 12px 14px;
+                border-radius: 10px;
+                font-size: 0.95rem;
+                outline: none;
+                transition: 0.2s;
+            }
+
+                .form-group input:focus,
+                .form-group select:focus,
+                .form-group textarea:focus {
+                    border-color: var(--gold);
+                }
+
+        .submit-btn {
+            width: 100%;
+            margin-top: 20px;
+            background: var(--green);
+            color: #fff;
+            padding: 14px;
+            border: none;
+            border-radius: 12px;
+            font-size: 1.05rem;
+            font-weight: 800;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+            .submit-btn:hover {
+                background: var(--green-hover);
+            }
+
+        /* Footer */
+        footer {
+            padding: 45px 0 90px;
+            text-align: center;
+            color: var(--text-muted);
+        }
+
+        .footer-phones {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin: 18px 0;
+        }
+
+        .footer-phone {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            color: var(--gold);
+            padding: 10px 22px;
+            border-radius: 10px;
+            font-weight: 800;
+            font-size: 1.1rem;
+            direction: ltr;
+        }
+
+        /* Floating Buttons */
+        .floating-actions {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            z-index: 999;
+            transition: opacity 0.2s, transform 0.2s;
+        }
+
+            .floating-actions.hidden {
+                opacity: 0;
+                pointer-events: none;
+                transform: translateY(20px);
+            }
+
+        .float-btn {
+            padding: 12px 18px;
+            border-radius: 999px;
+            font-weight: 800;
+            font-size: 0.92rem;
+            color: #fff;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.45);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .float-call {
+            background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+            color: #070B14;
+        }
+
+        .float-wa {
+            background: var(--green);
+        }
+
+        /* Modal */
+        .modal {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.88);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            z-index: 2000;
+            padding: 20px;
+        }
+
+            .modal.open {
+                display: flex;
+            }
+
+            .modal img {
+                max-width: 92%;
+                max-height: 85vh;
+                border-radius: 14px;
+                border: 2px solid var(--gold);
+            }
+
+        @media (max-width: 900px) {
+            .hero-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero h2 {
+                font-size: 2rem;
+            }
+
+            .hero-stats {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            nav ul {
+                display: none;
+            }
+
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-wrapper">
+            <div class="brand">
+                <div class="brand-icon">أ</div>
+                <div class="brand-text">
+                    <h1>أبو يونس للإنقاذ</h1>
+                    <span>Abo Younis Towing &amp; Rescue</span>
+                </div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">الرئيسية</a></li>
+                    <li><a href="#services">خدماتنا</a></li>
+                    <li><a href="#portfolio">سابقة أعمالنا</a></li>
+                    <li><a href="#order">اطلب ونش</a></li>
+                </ul>
+            </nav>
+            <a href="tel:01036657222" class="header-call" dir="ltr">01036657222</a>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container hero-grid">
+            <div>
+                <div class="badge">خدمة طوارئ 24 ساعه في جميع أنحاء الجمهورية</div>
+                <h2><span>أبو يونس للإنقاذ</span><br>ونش إنقاذ سيارات ونقل كرفانات</h2>
+                <p>
+                    نصل إليك فوراً أينما كنت بأحدث أسطول أوناش مجهز لنقل السيارات الملاكي والفارهة، الكرفانات والوحدات الجاهزة، وعربات الجولف كار بأعلى معايير الأمان.
+                </p>
+                <div class="hero-actions">
+                    <a href="tel:01036657222" class="btn-primary">اتصل الآن: <span dir="ltr">01036657222</span></a>
+                    <a href="https://wa.me/201036657222" target="_blank" class="btn-whatsapp">اطلب عبر واتساب</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-box"><strong>24 ساعه</strong><span>خدمة مستمرة</span></div>
+                    <div class="stat-box"><strong>سريع وآمن</strong><span>وصول فوري</span></div>
+                    <div class="stat-box"><strong>كل المحافظات</strong><span>تغطية شاملة</span></div>
+                    <div class="stat-box"><strong>أسطول حديث</strong><span>تثبيت احترافي</span></div>
+                </div>
+            </div>
+            <div class="hero-banner-card">
+                <img src="images/1.jpeg" alt="أبو يونس للإنقاذ">
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="section">
+        <div class="container">
+            <div class="section-title">
+                <h3><span>خدماتنا</span> المتميزة</h3>
+                <p>حلول نقل وإنقاذ متكاملة على مدار الساعة بأعلى درجات الدقة والأمان</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h4>إنقاذ ونقل السيارات</h4>
+                    <p>نقل آمن للسيارات الملاكي، الفارهة، الـ SUV، سيارات الإسعاف، وإنقاذ حوادث الطرق في أسرع وقت.</p>
+                </div>
+                <div class="service-card">
+                    <h4>نقل الكرفانات والوحدات الجاهزة</h4>
+                    <p>شحن ونقل الكرفانات والكونتينرات والمكاتب المتنقلة بمختلف الأحجام بأوناش مجهزة تماماً.</p>
+                </div>
+                <div class="service-card">
+                    <h4>نقل الجولف كار والمركبات الخاصة</h4>
+                    <p>نقل عربات الجولف كار والسيارات الكلاسيكية داخل الكمبوندات والقرى السياحية بأحزمة تثبيت مخصصة.</p>
+                </div>
+                <div class="service-card">
+                    <h4>النقل للموانئ وجميع المحافظات</h4>
+                    <p>تغطية شاملة من وإلى ميناء سفاجا البحري، الساحل الشمالي، الغردقة، الصعيد، والقاهرة الكبرى.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="section">
+        <div class="container">
+            <div class="section-title">
+                <h3>سابقة <span>أعمالنا</span></h3>
+                <p>صور حقيقية من عمليات الإنقاذ والنقل اليومية في مختلف أنحاء الجمهورية</p>
+            </div>
+            <div class="filter-tabs">
+                <button class="filter-btn active" onclick="filterWorks('all', this)">الكل</button>
+                <button class="filter-btn" onclick="filterWorks('cars', this)">سيارات وفاخرة</button>
+                <button class="filter-btn" onclick="filterWorks('caravans', this)">كرفانات وحاويات</button>
+                <button class="filter-btn" onclick="filterWorks('golf', this)">جولف كار</button>
+            </div>
+            <div class="portfolio-grid" id="portfolioGrid">
+                <div class="work-card" data-category="cars" onclick="openModal('images/work-1.jpeg')">
+                    <img src="images/13.jpeg" alt="نقل سيارة إسعاف">
+                    <div class="work-info"><span class="work-tag">سيارات وإنقاذ</span><h4>نقل سيارة إسعاف مجهزة بأعلى معايير الأمان</h4></div>
+                </div>
+                <div class="work-card" data-category="caravans" onclick="openModal('images/work-2.jpeg')">
+                    <img src="images/12.jpeg" alt="نقل كرفان ليلاً">
+                    <div class="work-info"><span class="work-tag">كرفانات</span><h4>نقل كرفان ووحدة سكنية جاهزة ليلاً (24 ساعة)</h4></div>
+                </div>
+                <div class="work-card" data-category="cars" onclick="openModal('images/work-3.jpeg')">
+                    <img src="images/11.jpeg" alt="ميناء سفاجا">
+                    <div class="work-info"><span class="work-tag">سيارات وموانئ</span><h4>نقل سيارة SUV من أمام ميناء سفاجا البحري</h4></div>
+                </div>
+                <div class="work-card" data-category="caravans" onclick="openModal('images/work-4.jpeg')">
+                    <img src="images/9.jpeg" alt="أسطول كرفانات">
+                    <div class="work-info"><span class="work-tag">كرفانات</span><h4>أسطول نقل كرفانات ووحدات إدارية متكاملة</h4></div>
+                </div>
+                <div class="work-card" data-category="golf" onclick="openModal('images/work-5.jpeg')">
+                    <img src="images/8.jpeg" alt="جولف كار وسيارة كلاسيكية">
+                    <div class="work-info"><span class="work-tag">جولف كار</span><h4>نقل جولف كار وسيارة كلاسيكية حمراء معاً</h4></div>
+                </div>
+                <div class="work-card" data-category="caravans" onclick="openModal('images/work-6.jpeg')">
+                    <img src="images/6.jpeg" alt="كرفان كبير">
+                    <div class="work-info"><span class="work-tag">كرفانات</span><h4>شحن ونقل وحدة كرفان كبيرة مجهزة</h4></div>
+                </div>
+                <div class="work-card" data-category="golf" onclick="openModal('images/work-7.jpeg')">
+                    <img src="images/7.jpeg" alt="عربتين جولف كار">
+                    <div class="work-info"><span class="work-tag">جولف كار</span><h4>نقل عربتين جولف كار (e-car) داخل الكمبوندات</h4></div>
+                </div>
+                <div class="work-card" data-category="golf" onclick="openModal('images/work-8.jpeg')">
+                    <img src="images/5.jpeg" alt="جولف كار وبيتش باجي">
+                    <div class="work-info"><span class="work-tag">جولف كار</span><h4>نقل جولف كار ومركبة بيتش باجي كلاسيكية</h4></div>
+                </div>
+                <div class="work-card" data-category="golf" onclick="openModal('images/work-9.jpeg')">
+                    <img src="images/10.jpeg" alt="جولف كار مثبتة">
+                    <div class="work-info"><span class="work-tag">جولف كار</span><h4>نقل عربتين جولف كار بأحزمة تثبيت احترافية</h4></div>
+                </div>
+                <div class="work-card" data-category="cars" onclick="openModal('images/work-10.jpeg')">
+                    <img src="images/2.jpeg" alt="قافلة سيارات فارهة">
+                    <div class="work-info"><span class="work-tag">سيارات فارهة</span><h4>قافلة أوناش لنقل سيارات فارهة (سيدان وSUV)</h4></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="order" class="section order-section">
+        <div class="container">
+            <div class="section-title">
+                <h3>اطلب <span>ونش</span> الآن</h3>
+                <p>املأ البيانات وسيتم توجيهك فوراً برسالة جاهزة على واتساب</p>
+            </div>
+            <div class="order-box">
+                <form id="orderForm" onsubmit="sendWhatsApp(event)">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="serviceType">نوع الخدمة</label>
+                            <select id="serviceType" required>
+                                <option value="إنقاذ ونقل سيارة">إنقاذ ونقل سيارة</option>
+                                <option value="نقل كرفان / وحدة جاهزة">نقل كرفان / وحدة جاهزة</option>
+                                <option value="نقل جولف كار">نقل جولف كار</option>
+                                <option value="نقل معدات / أخرى">نقل معدات / أخرى</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">رقم الهاتف للتواصل</label>
+                            <input type="tel" id="phone" placeholder="مثال: 010xxxxxxxx" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="pickup">موقع الاستلام (مطلوب)</label>
+                            <input type="text" id="pickup" placeholder="مثال: بني سويف / ميناء سفاجا / القاهرة" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="dropoff">وجهة التوصيل (اختياري للطوارئ)</label>
+                            <input type="text" id="dropoff" placeholder="أين تريد توصيل المركبة؟">
+                        </div>
+                        <div class="form-group full">
+                            <label for="notes">ملاحظات إضافية (اختياري)</label>
+                            <textarea id="notes" rows="3" placeholder="نوع السيارة أو أي تفاصيل مهمة..."></textarea>
+                        </div>
+                    </div>
+                    <button type="submit" class="submit-btn">إرسال الطلب فوراً عبر واتساب</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <h3 style="color:#fff; font-size:1.5rem;">أبو يونس للإنقاذ</h3>
+            <p>خدمة 24 ساعة طوال أيام الأسبوع في جميع أنحاء الجمهورية</p>
+            <div class="footer-phones">
+                <a href="tel:01036657222" class="footer-phone">01036657222</a>
+                <a href="tel:01098516773" class="footer-phone">01098516773</a>
+            </div>
+            <p style="font-size:0.85rem;">© 2026 أبو يونس للإنقاذ (Abo Younis Towing &amp; Rescue). جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <div class="floating-actions" id="floatingActions">
+        <a href="tel:01036657222" class="float-btn float-call">اتصل الآن</a>
+        <a href="https://wa.me/201036657222" target="_blank" class="float-btn float-wa">واتساب</a>
+    </div>
+
+    <div class="modal" id="imgModal" onclick="closeModal()">
+        <img id="modalImg" src="" alt="معاينة الصورة">
+    </div>
+
+    <script>
+        function filterWorks(category, btn) {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.querySelectorAll('.work-card').forEach(card => {
+        card.style.display = (category === 'all' || card.dataset.category === category) ? 'block' : 'none';
+        });
+        }
+
+        function openModal(src) {
+        document.getElementById('modalImg').src = src;
+        document.getElementById('imgModal').classList.add('open');
+        }
+
+        function closeModal() {
+        document.getElementById('imgModal').classList.remove('open');
+        }
+
+        function sendWhatsApp(e) {
+        e.preventDefault();
+        const service = document.getElementById('serviceType').value;
+        const phone = document.getElementById('phone').value.trim();
+        const pickup = document.getElementById('pickup').value.trim();
+        const dropoff = document.getElementById('dropoff').value.trim() || 'لم يُحدد بعد';
+        const notes = document.getElementById('notes').value.trim() || 'لا توجد';
+
+        const message =
+        `طلب جديد - أبو يونس للإنقاذ\n` +
+        `الخدمة: ${service}\n` +
+        `رقم العميل: ${phone}\n` +
+        `مكان الاستلام: ${pickup}\n` +
+        `وجهة التوصيل: ${dropoff}\n` +
+        `ملاحظات: ${notes}`;
+
+        window.open(`https://wa.me/201036657222?text=${encodeURIComponent(message)}`, '_blank');
+        }
+
+        // Hide floating buttons when typing on mobile
+        const floating = document.getElementById('floatingActions');
+        document.querySelectorAll('input, textarea, select').forEach(el => {
+        el.addEventListener('focus', () => floating.classList.add('hidden'));
+        el.addEventListener('blur', () => floating.classList.remove('hidden'));
+        });
+    </script>
+</body>
+</html>
